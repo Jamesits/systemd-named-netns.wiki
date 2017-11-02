@@ -42,3 +42,5 @@ Name=eth0
 [Network]
 Bridge=br0
 ```
+
+Then `systemctl reload systemd-networkd`
