@@ -1,4 +1,4 @@
-I have a company IT VPN (Cisco AnyConnect/OpenConnect) which tunnels everything once connected. That means I can't access my LAN once connected. Using netns' per-process routing capability I can easily bypass this limitation.
+I have a company IT VPN (Cisco AnyConnect/OpenConnect) which tunnels everything. That means I can't access my LAN once connected. Using netns' per-process routing capability I can easily bypass this limitation.
 
 Firstly we need to config NAT for netns: put the following content in `/etc/default/netns-nat-vpn`
 ```
