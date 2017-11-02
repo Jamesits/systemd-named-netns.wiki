@@ -45,11 +45,9 @@ pi@raspberrypi:~$ sudo netstat -tulpn
 Active Internet connections (only servers)
 Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
 tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      957/sshd
-tcp        0      0 127.0.0.1:8388          0.0.0.0:*               LISTEN      960/ss-server
 tcp6       0      0 :::53                   :::*                    LISTEN      1/init
 tcp6       0      0 :::853                  :::*                    LISTEN      1/init
 tcp6       0      0 :::22                   :::*                    LISTEN      957/sshd
-udp        0      0 127.0.0.1:8388          0.0.0.0:*                           960/ss-server
 udp        0      0 0.0.0.0:5353            0.0.0.0:*                           366/avahi-daemon: r
 udp        0      0 0.0.0.0:52708           0.0.0.0:*                           366/avahi-daemon: r
 udp        0      0 0.0.0.0:68              0.0.0.0:*                           690/dhclient
