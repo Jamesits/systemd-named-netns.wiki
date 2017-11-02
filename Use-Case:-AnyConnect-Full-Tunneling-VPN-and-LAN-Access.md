@@ -8,7 +8,7 @@ CIDR=30
 ```
 (Note: don't collide with your own LAN IP range and VPN endpoint IP range.)
 
-Enable IPv4 forwarding: edit `/etc/sysctl.d/99-sysctl.conf`, find the following 2 lines and uncomment them:
+Enable IP forwarding: edit `/etc/sysctl.d/99-sysctl.conf`, find the following 2 lines and uncomment them:
 ```
 net.ipv4.ip_forward=1
 net.ipv6.conf.all.forwarding=1
