@@ -1,5 +1,3 @@
-# Use Case: Listen Port Collision
-
 I'm going to run 2 DNS servers on the same Linux machine:
  * [m13253/dns-over-https](https://github.com/m13253/dns-over-https) is used to recursively query DNS which bypasses any ISP-level DNS polluting/proxying. 
  * [Knot Resolver](https://www.knot-resolver.cz/) is used to cache the result and provide DNS for my LAN. 
