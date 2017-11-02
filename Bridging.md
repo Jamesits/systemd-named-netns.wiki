@@ -14,6 +14,8 @@ iface br0 inet6 auto
 
 Then `ifup br0`.
 
+If it fails to create the bridge, `apt install bridge-utils`.
+
 ## Using systemd-networkd
 
 Create 3 files under `/etc/systemd/network`:
