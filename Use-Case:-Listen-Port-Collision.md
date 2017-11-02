@@ -37,7 +37,7 @@ ListenDatagram=[::]:53
 ```
 
 Config knot-resolver to use dns-over-https client as upstream:
-Write the following line to `/etc/knot-resolver/kresd.conf`
+Write the following line to the end of `/etc/knot-resolver/kresd.conf`
 ```
 policy.add(policy.all(policy.FORWARD({'192.168.x.y'})))
 ```
