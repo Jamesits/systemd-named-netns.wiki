@@ -56,3 +56,5 @@ pi@raspberrypi:~$ curl ip.sb
 pi@raspberrypi:~$ sudo chnetns vpn curl ip.sb
 [IP address of my company VPN]
 ```
+
+Note: If you can't connect to Internet from outside netns when connected to VPN, check `/etc/resolv.conf` again and remove entries added by VPN. Older systemd may not be aware of it. 
