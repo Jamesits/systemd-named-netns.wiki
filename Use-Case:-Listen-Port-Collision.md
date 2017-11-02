@@ -26,9 +26,27 @@ MACADDR=00:11:22:33:44:55
 
 (Don't forget to create bridge `br0` beforehand! See [wiki/Bridging](https://github.com/Jamesits/systemd-named-netns/wiki/Bridging) if you don't know how to.)
 
+Then we config knot-resolver to listen to 0.0.0.0 too. This is done by overwriting `kresd.socket`:
+Create file `/etc/systemd/system/kresd.socket.d/listen.conf`, fill in
+```
+[Socket]
+ListenStream=
+ListenDatagram=
+ListenStream=[::]:53
+ListenDatagram=[::]:53
+```
+
+Config knot-resolver to use dns-over-https client as upstream:
+Write the following line to `/etc/knot-resolver/kresd.conf`
+```
+policy.add(policy.all(policy.FORWARD({'192.168.x.y'})))
+```
+Where `192.168.x.y` should be the IP of `doh` netns.
+
 Now start everything:
 ```shell
 systemctl daemon-reload
+systemctl restart kresd.socket
 systemctl start netns-bridge@doh
 systemctl start doh-client 
 ```
