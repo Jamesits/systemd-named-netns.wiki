@@ -21,7 +21,7 @@ DHCPV4=1
 #CIDR=24
 #GATEWAY=192.168.1.1
 
-# If you need static MAC
+# If you need static MAC on device outside
 #MACADDR=00:11:22:33:44:55
 
 # Device name outside netns
@@ -38,6 +38,9 @@ GATEWAY_IP=192.168.99.1
 CLIENT_IP=192.168.99.2
 # Needless to say
 CIDR=30
+
+# If you need static MAC on device outside
+#MACADDR=00:11:22:33:44:55
 
 # Device name outside netns
 DEVNAME_OUTSIDE=veth0
