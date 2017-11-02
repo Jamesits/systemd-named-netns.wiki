@@ -26,7 +26,7 @@ MACADDR=00:11:22:33:44:55
 
 (Don't forget to create bridge `br0` beforehand! See [wiki/Bridging](https://github.com/Jamesits/systemd-named-netns/wiki/Bridging) if you don't know how to.)
 
-Then we config knot-resolver to listen to 0.0.0.0 too. This is done by overwriting `kresd.socket`:
+Then we config knot-resolver to listen to `[::]`(IPv6 equvalent of `0.0.0.0`, includes IPv4 when listening) too. This is done by overwriting `kresd.socket`:
 Create file `/etc/systemd/system/kresd.socket.d/listen.conf`, fill in
 ```
 [Socket]
