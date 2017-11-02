@@ -20,7 +20,7 @@ Set up a different `resolv.conf` for netns since VPN may mess up with it:
 mkdir -p /etc/netns/vpn
 echo "nameserver 8.8.8.8" | tee /etc/netns/vpn/resolv.conf
 ```
-`/etc/netns/vpn/resolv.conf` will be bind to `/etc/resolv.conf` in netns `vpn`. (Systemd v233 and later only)
+`/etc/netns/vpn/resolv.conf` will be bind to `/etc/resolv.conf` in netns `vpn`.
 
 Then we set up netns:
 ```shell
