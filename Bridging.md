@@ -1,4 +1,4 @@
-# Bridging
+Assume you have `eth0` now and want to create bridge `br0`.
 
 ## Using `/etc/network/interfaces`
 
