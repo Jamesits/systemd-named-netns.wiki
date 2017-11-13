@@ -1,4 +1,6 @@
-Assume you have `eth0` now and want to create bridge `br0`.
+Assume you have `eth0` now, which is configured by DHCPv4 and IPv6 SLAAC, and want to create bridge `br0`. 
+
+**Do not do this on machines that you only have remote access if you don't know what you are doing. You might lose access to it until there is someone to reconfigure it physically.**
 
 ## Using `/etc/network/interfaces`
 
