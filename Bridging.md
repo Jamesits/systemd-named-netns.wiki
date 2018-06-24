@@ -27,7 +27,6 @@ Create 3 files under `/etc/systemd/network`:
 [NetDev]
 Name=br0
 Kind=bridge
-br0.network
 ```
 ### `br0.network`
 ```
@@ -36,7 +35,6 @@ Name=br0
 
 [Network]
 DHCP=ipv4
-eth0.network
 ```
 ### `eth0.network`
 ```
@@ -47,4 +45,4 @@ Name=eth0
 Bridge=br0
 ```
 
-Then `systemctl reload systemd-networkd`.
+Then `systemctl restart systemd-networkd`.
