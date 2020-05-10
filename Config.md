@@ -7,7 +7,7 @@ You may need this if you use bridging or NAT mode.
 
 Global config file is located at `/etc/default/netns-bridge` and `/etc/default/netns-nat`. 
 
-You can create individual config files for each netns named `netns-bridge-foo` or `netns-nat-foo` to override global config.
+You can create individual config files for each netns named `netns-foo` to override global config.
 
 ## Bridging
 ```
