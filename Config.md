@@ -5,7 +5,7 @@ Create a file named `/etc/netns/your_netns_name/resolv.conf` then start netns.
 
 You may need this if you use bridging or NAT mode.
 
-Global config file is located at `/etc/default/netns-bridge` and `/etc/default/netns-nat`. 
+Global config file is located at `/etc/default/netns`. 
 
 You can create individual config files for each netns named `netns-foo` to override global config.
 
