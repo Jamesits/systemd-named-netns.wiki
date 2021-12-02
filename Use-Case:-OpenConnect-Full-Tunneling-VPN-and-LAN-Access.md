@@ -1,19 +1,14 @@
+Note: This will implicitly enable forwarding (routing) on both IPv4 and IPv6 which might be a security risk for you. You might need to adjust your firewall. 
+
 I have a company IT VPN (Cisco AnyConnect/OpenConnect) which tunnels everything. That means I can't access my LAN once connected. Using netns' per-process routing capability I can easily bypass this limitation.
 
 Firstly we need to config NAT for netns: put the following content in `/etc/default/netns-nat-vpn`
 ```
-GATEWAY_IP=10.192.1.1
-CLIENT_IP=10.192.1.2
-CIDR=30
+IPADDR_OUTSIDE=10.192.1.1/30
+IPADDR=10.192.1.2/30
+GATEWAY=10.192.1.1/30
 ```
 (Note: don't collide with your own LAN IP range and VPN endpoint IP range.)
-
-Enable IP forwarding: edit `/etc/sysctl.d/99-sysctl.conf`, find the following 2 lines and uncomment them:
-```
-net.ipv4.ip_forward=1
-net.ipv6.conf.all.forwarding=1
-```
-Apply changes using `sysctl -p /etc/sysctl.d/99-sysctl.conf`.
 
 Set up a different `resolv.conf` for netns since VPN may mess up with it:
 ```shell
